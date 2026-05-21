@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RKP Thangamaligai – Premium Jewellery</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="shortcut icon" href="logo.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════ TOP BAR ═══ -->
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="top-bar-left">
+      <span id="live-datetime"></span>
+      <span class="dot-sep">•</span>
+      <span class="live-dot"></span>
+      <span data-en="Live Gold Rate Available" data-ta="நேரடி தங்க விலை கிடைக்கிறது">Live Gold Rate Available</span>
+    </div>
+    <div class="top-bar-right">
+      <button class="lang-toggle" id="langBtn" onclick="toggleLang()">
+        <i class="fa fa-globe"></i> <span id="langLabel">தமிழ்</span>
+      </button>
+      <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()">
+        <i class="fa fa-moon" id="themeIcon"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════ NAVBAR ═══ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">
+     <!--  <div class="logo-img">
+          <img src="logo.png" alt="logo">
+        </div> -->
+      <span class="logo-rkp">RKP</span>
+      <div class="logo-text-block">
+        <span class="logo-main" data-en="Thangamaligai" data-ta="தங்கமாளிகை">Thangamaligai</span>
+        <span class="logo-sub" data-en="Premium Jewellery · Pattukkottai" data-ta="உயரிய நகைகள் · பட்டுக்கோட்டை">Premium Jewellery · Pattukkottai</span>
+      </div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" data-en="Home" data-ta="முகப்பு">Home</a></li>
+      <li><a href="#gold-rate" data-en="Gold Rate" data-ta="தங்க விலை">Gold Rate</a></li>
+      <li><a href="#collections" data-en="Collections" data-ta="சேகரிப்புகள்">Collections</a></li>
+      <li><a href="#about" data-en="About" data-ta="எங்களை பற்றி">About</a></li>
+      <li><a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a></li>
+      <li><a href="https://wa.me/919655297522" target="_blank" class="nav-cta" data-en="WhatsApp Us" data-ta="வாட்ஸ்அப்">WhatsApp Us</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════ STICKY GOLD BAR ═══ -->
+<div class="sticky-gold-bar" id="stickyBar">
+  <div class="sgb-inner">
+    <span class="sgb-item">
+      <i class="fa fa-coins"></i>
+      <span data-en="22K Gold" data-ta="22K தங்கம்">22K Gold</span>:
+      <strong id="sgb-22k">₹7,180</strong><span class="sgb-unit">/g</span>
+    </span>
+    <span class="sgb-divider">|</span>
+    <span class="sgb-item">
+      <i class="fa fa-gem"></i>
+      <span data-en="24K Gold" data-ta="24K தங்கம்">24K Gold</span>:
+      <strong id="sgb-24k">₹7,820</strong><span class="sgb-unit">/g</span>
+    </span>
+    <span class="sgb-divider">|</span>
+    <span class="sgb-item">
+      <i class="fa fa-star"></i>
+      <span data-en="Silver" data-ta="வெள்ளி">Silver</span>:
+      <strong id="sgb-silver">₹92</strong><span class="sgb-unit">/g</span>
+    </span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ HERO ═══ -->
+<section class="hero" id="home">
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-overlay"></div>
+
+  <!-- Slides -->
+  <div class="hero-slides">
+    <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=1600&auto=format&fit=crop')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=1600&auto=format&fit=crop')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1633810542706-90e5ff7557be?w=1600&auto=format&fit=crop')"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-preheading animate-fade-up" data-en="Since 1990 · Pattukkottai's Most Trusted" data-ta="1990 முதல் · பட்டுக்கோட்டையின் நம்பகமான நகைக்கடை">Since 1990 · Pattukkottai's Most Trusted</p>
+    <h1 class="hero-heading animate-fade-up delay-1">
+      <span class="shimmer-text" data-en="Crafting Timeless" data-ta="நித்திய அழகு">Crafting Timeless</span><br/>
+      <span class="gold-stroke" data-en="Elegance in Gold" data-ta="தங்கத்தில் கொத்தப்பட்டது">Elegance in Gold</span>
+    </h1>
+    <p class="hero-sub animate-fade-up delay-2" data-en="Explore exquisite gold, silver &amp; diamond collections designed for every celebration." data-ta="ஒவ்வொரு கொண்டாட்டத்திற்கும் வடிவமைக்கப்பட்ட தங்கம், வெள்ளி மற்றும் வைர நகைகளை ஆராயுங்கள்.">Explore exquisite gold, silver &amp; diamond collections designed for every celebration.</p>
+    <div class="hero-btns animate-fade-up delay-3">
+      <a href="#collections" class="btn-gold" data-en="Explore Collections" data-ta="சேகரிப்புகளை காண்க">Explore Collections</a>
+      <a href="#gold-rate" class="btn-outline" data-en="Live Gold Rate" data-ta="நேரடி தங்க விலை">Live Gold Rate</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-line"></div>
+    <span data-en="Scroll" data-ta="கீழே செல்ல">Scroll</span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ GOLD RATE ═══ -->
+<section class="gold-rate-section" id="gold-rate">
+  <div class="container">
+    <div class="section-label" data-en="Market Rates" data-ta="சந்தை விலை">Market Rates</div>
+    <h2 class="section-title" data-en="Live Gold Rate Today" data-ta="இன்றைய நேரடி தங்க விலை">Live Gold Rate Today</h2>
+    <p class="section-sub" data-en="Updated daily. All prices per gram (Tamil Nadu)." data-ta="தினமும் புதுப்பிக்கப்படுகிறது. அனைத்து விலைகளும் கிராமுக்கு (தமிழ்நாடு).">Updated daily. All prices per gram (Tamil Nadu).</p>
+
+    <div class="gold-cards">
+      <div class="gold-card" data-aos="fade-up">
+        <div class="gc-icon"><i class="fa fa-coins"></i></div>
+        <div class="gc-label" data-en="22K Gold" data-ta="22K தங்கம்">22K Gold</div>
+        <div class="gc-price" id="price-22k">₹7,180</div>
+        <div class="gc-unit" data-en="per gram" data-ta="கிராமுக்கு">per gram</div>
+        <div class="gc-trend up"><i class="fa fa-arrow-up"></i> <span>0.8%</span></div>
+        <div class="gc-shine"></div>
+      </div>
+      <div class="gold-card featured" data-aos="fade-up" data-aos-delay="100">
+        <div class="gc-badge" data-en="Most Popular" data-ta="மிகவும் பிரபலமானது">Most Popular</div>
+        <div class="gc-icon"><i class="fa fa-star"></i></div>
+        <div class="gc-label" data-en="24K Gold (Pure)" data-ta="24K தங்கம் (தூய்மையான)">24K Gold (Pure)</div>
+        <div class="gc-price" id="price-24k">₹7,820</div>
+        <div class="gc-unit" data-en="per gram" data-ta="கிராமுக்கு">per gram</div>
+        <div class="gc-trend up"><i class="fa fa-arrow-up"></i> <span>1.2%</span></div>
+        <div class="gc-shine"></div>
+      </div>
+      <div class="gold-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="gc-icon"><i class="fa fa-gem"></i></div>
+        <div class="gc-label" data-en="Silver" data-ta="வெள்ளி">Silver</div>
+        <div class="gc-price" id="price-silver">₹92</div>
+        <div class="gc-unit" data-en="per gram" data-ta="கிராமுக்கு">per gram</div>
+        <div class="gc-trend down"><i class="fa fa-arrow-down"></i> <span>0.3%</span></div>
+        <div class="gc-shine"></div>
+      </div>
+    </div>
+
+    <div class="gold-note">
+      <i class="fa fa-circle-info"></i>
+      <span data-en="Rates are indicative. Visit showroom or WhatsApp for exact buying/making charges." data-ta="விலைகள் தோராயமானவை. சரியான விலைக்கு கடையை வாருங்கள் அல்லது வாட்ஸ்அப் செய்யுங்கள்.">Rates are indicative. Visit showroom or WhatsApp for exact buying/making charges.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ COLLECTIONS ═══ -->
+<section class="collections-section" id="collections">
+  <div class="container">
+    <div class="section-label" data-en="Our Collections" data-ta="எங்கள் சேகரிப்புகள்">Our Collections</div>
+    <h2 class="section-title" data-en="Jewellery for Every Occasion" data-ta="ஒவ்வொரு சந்தர்ப்பத்திற்கும் நகைகள்">Jewellery for Every Occasion</h2>
+    <p class="section-sub" data-en="From bridal grandeur to everyday elegance — curated with love and craftsmanship." data-ta="மணமகள் ஆடம்பரம் முதல் அன்றாட அழகு வரை — அன்போடும் கலைத்திறனோடும் தொகுக்கப்பட்டது.">From bridal grandeur to everyday elegance — curated with love and craftsmanship.</p>
+
+    <div class="collections-grid">
+      <div class="coll-card big" data-aos="fade-right">
+        <img src="https://images.unsplash.com/photo-1610991149688-c1321006bcc1?w=800&auto=format&fit=crop" alt="Bridal Gold"/>
+        <div class="coll-overlay">
+          <span class="coll-tag" data-en="Bridal Collection" data-ta="மணமகள் சேகரிப்பு">Bridal Collection</span>
+          <h3 data-en="Wedding Gold Sets" data-ta="திருமண தங்க நகைகள்">Wedding Gold Sets</h3>
+          <p data-en="Timeless bridal designs crafted with heritage patterns." data-ta="பாரம்பரிய வடிவங்களில் உருவாக்கப்பட்ட மணமகள் நகைகள்.">Timeless bridal designs crafted with heritage patterns.</p>
+          <a href="https://wa.me/919655297522?text=I'm interested in Bridal Collection" target="_blank" class="coll-btn" data-en="Enquire Now" data-ta="இப்போது விசாரிக்கவும்">Enquire Now</a>
+        </div>
+      </div>
+
+      <div class="coll-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?w=600&auto=format&fit=crop" alt="Gold Rings"/>
+        <div class="coll-overlay">
+          <span class="coll-tag" data-en="Rings" data-ta="மோதிரங்கள்">Rings</span>
+          <h3 data-en="Gold & Diamond Rings" data-ta="தங்க மற்றும் வைர மோதிரங்கள்">Gold & Diamond Rings</h3>
+          <a href="https://wa.me/919655297522?text=I'm interested in Rings" target="_blank" class="coll-btn" data-en="Enquire Now" data-ta="விசாரிக்கவும்">Enquire Now</a>
+        </div>
+      </div>
+
+      <div class="coll-card" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600&auto=format&fit=crop" alt="Necklaces"/>
+        <div class="coll-overlay">
+          <span class="coll-tag" data-en="Necklaces" data-ta="மாலைகள்">Necklaces</span>
+          <h3 data-en="Gold Chains & Necklaces" data-ta="தங்க சங்கிலிகள் மற்றும் மாலைகள்">Gold Chains & Necklaces</h3>
+          <a href="https://wa.me/919655297522?text=I'm interested in Necklaces" target="_blank" class="coll-btn" data-en="Enquire Now" data-ta="விசாரிக்கவும்">Enquire Now</a>
+        </div>
+      </div>
+
+      <div class="coll-card" data-aos="fade-up" data-aos-delay="200">
+        <img src="bangles.jpg" alt="Bangles"/>
+        <div class="coll-overlay">
+          <span class="coll-tag" data-en="Bangles" data-ta="வளையல்கள்">Bangles</span>
+          <h3 data-en="Traditional Bangles" data-ta="பாரம்பரிய வளையல்கள்">Traditional Bangles</h3>
+          <a href="https://wa.me/919655297522?text=I'm interested in Bangles" target="_blank" class="coll-btn" data-en="Enquire Now" data-ta="விசாரிக்கவும்">Enquire Now</a>
+        </div>
+      </div>
+
+      <div class="coll-card" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?w=600&auto=format&fit=crop" alt="Earrings"/>
+        <div class="coll-overlay">
+          <span class="coll-tag" data-en="Earrings" data-ta="காதணிகள்">Earrings</span>
+          <h3 data-en="Gold Earrings" data-ta="தங்க காதணிகள்">Gold Earrings</h3>
+          <a href="https://wa.me/919655297522?text=I'm interested in Earrings" target="_blank" class="coll-btn" data-en="Enquire Now" data-ta="விசாரிக்கவும்">Enquire Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ BRIDAL BANNER ═══ -->
+<section class="bridal-banner">
+  <div class="bb-overlay"></div>
+  <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=1600&auto=format&fit=crop" alt="Bridal Banner" class="bb-bg"/>
+  <div class="bb-content">
+    <p class="bb-pre" data-en="Special Offer" data-ta="சிறப்பு சலுகை">Special Offer</p>
+    <h2 data-en="Make Your Wedding Unforgettable" data-ta="உங்கள் திருமணத்தை மறக்க முடியாததாக ஆக்குங்கள்">Make Your Wedding Unforgettable</h2>
+    <p data-en="Exclusive bridal jewellery sets with best making charges. Book a private appointment today." data-ta="சிறந்த செய்கூலியுடன் பிரத்யேக மணமகள் நகை தொகுப்புகள். இன்றே தனியார் சந்திப்பு பதிவு செய்யுங்கள்.">Exclusive bridal jewellery sets with best making charges. Book a private appointment today.</p>
+    <a href="https://wa.me/919655297522?text=I want to book a Bridal appointment" target="_blank" class="btn-gold" data-en="Book Appointment" data-ta="சந்திப்பு பதிவு">Book Appointment</a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ ABOUT ═══ -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-block" data-aos="fade-right">
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1622398925373-3f91b1e275f5?w=700&auto=format&fit=crop" alt="RKP Showroom"/>
+          <div class="about-img-badge">
+            <span class="badge-num">30+</span>
+            <span class="badge-text" data-en="Years of Trust" data-ta="ஆண்டுகால நம்பிக்கை">Years of Trust</span>
+          </div>
+        </div>
+        <div class="about-img-secondary">
+          <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=400&auto=format&fit=crop" alt="Gold Craftsmanship"/>
+        </div>
+      </div>
+
+      <div class="about-text-block" data-aos="fade-left">
+        <div class="section-label" data-en="Our Story" data-ta="எங்கள் கதை">Our Story</div>
+        <h2 class="section-title" data-en="About RKP Thangamaligai" data-ta="RKP தங்கமாளிகை பற்றி">About RKP Thangamaligai</h2>
+        <p data-en="At RKP Thangamaligai, we believe jewellery is more than ornament — it is emotion, celebration, and tradition passed through generations." data-ta="RKP தங்கமாளிகையில், நகைகள் வெறும் அணிகலன்கள் மட்டுமல்ல — அவை உணர்வு, கொண்டாட்டம், மற்றும் தலைமுறைகளை கடந்து வரும் பாரம்பரியம் என்று நம்புகிறோம்.">At RKP Thangamaligai, we believe jewellery is more than ornament — it is emotion, celebration, and tradition passed through generations.</p>
+        <p data-en="Located in the heart of Pattukkottai, we proudly offer finely crafted gold, silver, and diamond collections that blend timeless tradition with modern elegance." data-ta="பட்டுக்கோட்டையின் மையத்தில் அமைந்துள்ள நாங்கள், காலத்தை வென்ற பாரம்பரியத்தையும் நவீன அழகையும் இணைக்கும் தங்கம், வெள்ளி மற்றும் வைர சேகரிப்புகளை பெருமையுடன் வழங்குகிறோம்.">Located in the heart of Pattukkottai, we proudly offer finely crafted gold, silver, and diamond collections that blend timeless tradition with modern elegance.</p>
+
+        <div class="about-features">
+          <div class="af-item">
+            <i class="fa fa-shield-halved"></i>
+            <div>
+              <strong data-en="BIS Hallmarked" data-ta="BIS முத்திரை">BIS Hallmarked</strong>
+              <span data-en="Certified purity guaranteed" data-ta="சான்றளிக்கப்பட்ட தூய்மை உத்தரவாதம்">Certified purity guaranteed</span>
+            </div>
+          </div>
+          <div class="af-item">
+            <i class="fa fa-rotate"></i>
+            <div>
+              <strong data-en="Exchange Policy" data-ta="பரிமாற்ற கொள்கை">Exchange Policy</strong>
+              <span data-en="Easy gold exchange facility" data-ta="எளிதான தங்க பரிமாற்ற வசதி">Easy gold exchange facility</span>
+            </div>
+          </div>
+          <div class="af-item">
+            <i class="fa fa-truck"></i>
+            <div>
+              <strong data-en="Custom Orders" data-ta="தனிப்பயன் ஆர்டர்கள்">Custom Orders</strong>
+              <span data-en="Design your dream jewellery" data-ta="உங்கள் கனவு நகைகளை வடிவமைக்கவும்">Design your dream jewellery</span>
+            </div>
+          </div>
+          <div class="af-item">
+            <i class="fa fa-phone"></i>
+            <div>
+              <strong data-en="WhatsApp Support" data-ta="வாட்ஸ்அப் ஆதரவு">WhatsApp Support</strong>
+              <span data-en="Get rates & enquiries instantly" data-ta="உடனடியாக விலை மற்றும் விசாரணைகள் பெறுங்கள்">Get rates & enquiries instantly</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://wa.me/919655297522" target="_blank" class="btn-gold" data-en="Chat with Us" data-ta="எங்களுடன் பேசுங்கள்">Chat with Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ MODEL SHOWCASE ═══ -->
+<!-- <section class="showcase-section">
+  <div class="container">
+    <div class="section-label" data-en="Look Book" data-ta="லுக் புக்">Look Book</div>
+    <h2 class="section-title" data-en="Wear the Royalty" data-ta="ராஜகீயத்தை அணியுங்கள்">Wear the Royalty</h2>
+    <div class="showcase-grid">
+      <div class="showcase-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1583391733981-8498408ee4b6?w=500&auto=format&fit=crop" alt="Model with jewellery"/>
+        <div class="sc-label" data-en="Traditional Bridal Look" data-ta="பாரம்பரிய மணமகள் தோற்றம்">Traditional Bridal Look</div>
+      </div>
+      <div class="showcase-card tall" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4b4057?w=500&auto=format&fit=crop" alt="Model with necklace"/>
+        <div class="sc-label" data-en="Festive Gold Collection" data-ta="திருவிழா தங்க சேகரிப்பு">Festive Gold Collection</div>
+      </div>
+      <div class="showcase-card" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=500&auto=format&fit=crop" alt="Model with earrings"/>
+        <div class="sc-label" data-en="Everyday Elegance" data-ta="அன்றாட அழகு">Everyday Elegance</div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- ═══════════════════════════════════════════ TESTIMONIALS ═══ -->
+<!-- <section class="testimonials-section">
+  <div class="container">
+    <div class="section-label" data-en="Happy Customers" data-ta="மகிழ்ச்சியான வாடிக்கையாளர்கள்">Happy Customers</div>
+    <h2 class="section-title" data-en="What Our Customers Say" data-ta="எங்கள் வாடிக்கையாளர்கள் என்ன சொல்கிறார்கள்">What Our Customers Say</h2>
+    <div class="testimonials-grid">
+      <div class="testi-card" data-aos="fade-up">
+        <div class="testi-stars">★★★★★</div>
+        <p data-en="Bought my daughter's wedding set from RKP. The craftsmanship is outstanding and the price was very fair. Highly recommend!" data-ta="என் மகளின் திருமண நகைகளை RKP இல் வாங்கினேன். வேலைப்பாடு அற்புதமாக உள்ளது மற்றும் விலை மிகவும் நியாயமானது. மிகவும் பரிந்துரைக்கிறேன்!">Bought my daughter's wedding set from RKP. The craftsmanship is outstanding and the price was very fair. Highly recommend!</p>
+        <div class="testi-author">
+          <div class="testi-avatar">S</div>
+          <div>
+            <strong>Selvi R.</strong>
+            <span data-en="Pattukkottai" data-ta="பட்டுக்கோட்டை">Pattukkottai</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="testi-stars">★★★★★</div>
+        <p data-en="Best jewellery shop in Pattukkottai. Genuine quality, BIS hallmarked, and friendly staff. My family's go-to place for 15 years!" data-ta="பட்டுக்கோட்டையில் சிறந்த நகைக்கடை. உண்மையான தரம், BIS முத்திரை மற்றும் அன்பான ஊழியர்கள். 15 ஆண்டுகளாக என் குடும்பம் வரும் இடம்!">Best jewellery shop in Pattukkottai. Genuine quality, BIS hallmarked, and friendly staff. My family's go-to place for 15 years!</p>
+        <div class="testi-author">
+          <div class="testi-avatar">M</div>
+          <div>
+            <strong>Murugan K.</strong>
+            <span data-en="Aranthangi" data-ta="அரந்தாங்கி">Aranthangi</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="testi-stars">★★★★★</div>
+        <p data-en="Got custom bangles made for my sister's engagement. They turned out exactly as we imagined. Perfect and beautiful!" data-ta="என் தங்கைக்கு நிச்சயதார்த்தத்திற்கு தனிப்பயன் வளையல்கள் செய்தோம். அவர்கள் நாங்கள் கற்பனை செய்தது போலவே வந்தது. அழகாக இருக்கிறது!">Got custom bangles made for my sister's engagement. They turned out exactly as we imagined. Perfect and beautiful!</p>
+        <div class="testi-author">
+          <div class="testi-avatar">P</div>
+          <div>
+            <strong>Priya D.</strong>
+            <span data-en="Thanjavur" data-ta="தஞ்சாவூர்">Thanjavur</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ -->
+<!-- ═══════════════════════════════════════════ CONTACT ═══ -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="section-label" data-en="Find Us" data-ta="எங்களை கண்டுபிடியுங்கள்">Find Us</div>
+    <h2 class="section-title" data-en="Visit Our Showroom" data-ta="எங்கள் கடையை வாருங்கள்">Visit Our Showroom</h2>
+    <p class="section-sub" data-en="We're open 7 days a week. Come experience the warmth of our jewellery." data-ta="நாங்கள் வாரம் 7 நாட்கள் திறந்திருக்கிறோம். எங்கள் நகைகளின் அன்பை அனுபவிக்க வாருங்கள்.">We're open 7 days a week. Come experience the warmth of our jewellery.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info" data-aos="fade-right">
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa fa-location-dot"></i></div>
+          <div>
+            <strong data-en="Address" data-ta="முகவரி">Address</strong>
+            <span>37C, Thalayari St, Nadimuthu Nagar,<br/>Pattukkottai, Tamil Nadu 614601</span>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa fa-phone"></i></div>
+          <div>
+            <strong data-en="Phone" data-ta="தொலைபேசி">Phone</strong>
+            <a href="tel:+919655297522">+91 96552 97522</a>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa fa-envelope"></i></div>
+          <div>
+            <strong data-en="Email" data-ta="மின்னஞ்சல்">Email</strong>
+            <a href="mailto:rkpthangamaligai@gmail.com">rkpthangamaligai@gmail.com</a>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa fa-clock"></i></div>
+          <div>
+            <strong data-en="Timings" data-ta="நேரம்">Timings</strong>
+            <span data-en="09:25 AM – 09:00 PM (Mon–Sun)" data-ta="காலை 09:25 – இரவு 09:00 (திங்கள்–ஞாயிறு)">09:25 AM – 09:00 PM (Mon–Sun)</span>
+          </div>
+        </div>
+
+        <div class="contact-btns">
+          <a href="tel:+919655297522" class="btn-gold pulse-btn">
+            <i class="fa fa-phone"></i> <span data-en="Call Now" data-ta="இப்போது அழைக்கவும்">Call Now</span>
+          </a>
+          <a href="https://wa.me/919655297522" target="_blank" class="btn-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> <span data-en="WhatsApp Us" data-ta="வாட்ஸ்அப்">WhatsApp Us</span>
+          </a>
+          <a href="https://maps.google.com/?q=RKP+Thangamaligai+Pattukkottai" target="_blank" class="btn-outline">
+            <i class="fa fa-map-pin"></i> <span data-en="Get Directions" data-ta="வழி காண்க">Get Directions</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-map" data-aos="fade-left">
+        <div class="map-glass-card">
+          <p class="map-heading" data-en="Visit Our Showroom in Pattukkottai" data-ta="பட்டுக்கோட்டையில் எங்கள் கடையை வாருங்கள்">Visit Our Showroom in Pattukkottai</p>
+          <div class="map-frame-wrap">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d15695.819509257695!2d79.3236709!3d10.4251555!3m2!1i1024!2i768!4f13.1!2m1!1srkp%20thangamaligai%20jewellery%20pattukottai!5e0!3m2!1sen!2sin!4v1779355819523!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ INSTAGRAM ═══ -->
+<section class="instagram-section">
+  <div class="container">
+    <div class="insta-header">
+      <i class="fa-brands fa-instagram"></i>
+      <div>
+        <h3 data-en="Follow Us on Instagram" data-ta="இன்ஸ்டாகிராமில் பின்தொடருங்கள்">Follow Us on Instagram</h3>
+        <a href="https://instagram.com" target="_blank">@rkpthangamaligai</a>
+      </div>
+    </div>
+    <div class="insta-grid">
+      <a href="https://instagram.com" target="_blank" class="insta-item"><img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=300&auto=format&fit=crop" alt="insta1"/><div class="insta-hover"><i class="fa-brands fa-instagram"></i></div></a>
+      <a href="https://instagram.com" target="_blank" class="insta-item"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=300&auto=format&fit=crop" alt="insta2"/><div class="insta-hover"><i class="fa-brands fa-instagram"></i></div></a>
+      <a href="https://instagram.com" target="_blank" class="insta-item"><img src="https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?w=300&auto=format&fit=crop" alt="insta3"/><div class="insta-hover"><i class="fa-brands fa-instagram"></i></div></a>
+      <a href="https://instagram.com" target="_blank" class="insta-item"><img src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=300&auto=format&fit=crop" alt="insta4"/><div class="insta-hover"><i class="fa-brands fa-instagram"></i></div></a>
+      <a href="https://instagram.com" target="_blank" class="insta-item"><img src="https://images.unsplash.com/photo-1633810542706-90e5ff7557be?w=300&auto=format&fit=crop" alt="insta5"/><div class="insta-hover"><i class="fa-brands fa-instagram"></i></div></a>
+      <a href="https://instagram.com" target="_blank" class="insta-item"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=300&auto=format&fit=crop" alt="insta6"/><div class="insta-hover"><i class="fa-brands fa-instagram"></i></div></a>
+    </div>
+    <a href="https://instagram.com" target="_blank" class="btn-gold insta-follow-btn" data-en="Follow on Instagram" data-ta="இன்ஸ்டாகிராமில் பின்தொடருங்கள்">Follow on Instagram</a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-particles"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-rkp">RKP</span>
+          <span class="logo-main" data-en="Thangamaligai" data-ta="தங்கமாளிகை">Thangamaligai</span>
+        </div>
+        <p data-en="Your trusted jewellery destination in Pattukkottai since 1990. Crafting emotions into gold." data-ta="1990 முதல் பட்டுக்கோட்டையில் உங்கள் நம்பகமான நகை இடம். உணர்வுகளை தங்கமாக வடிவமைக்கிறோம்.">Your trusted jewellery destination in Pattukkottai since 1990. Crafting emotions into gold.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://wa.me/919655297522" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://youtube.com" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-en="Quick Links" data-ta="விரைவு இணைப்புகள்">Quick Links</h4>
+        <ul>
+          <li><a href="#home" data-en="Home" data-ta="முகப்பு">Home</a></li>
+          <li><a href="#gold-rate" data-en="Gold Rate" data-ta="தங்க விலை">Gold Rate</a></li>
+          <li><a href="#collections" data-en="Collections" data-ta="சேகரிப்புகள்">Collections</a></li>
+          <li><a href="#about" data-en="About Us" data-ta="எங்களை பற்றி">About Us</a></li>
+          <li><a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-en="Collections" data-ta="சேகரிப்புகள்">Collections</h4>
+        <ul>
+          <li><a href="#collections" data-en="Bridal Sets" data-ta="மணமகள் நகை தொகுப்பு">Bridal Sets</a></li>
+          <li><a href="#collections" data-en="Gold Rings" data-ta="தங்க மோதிரங்கள்">Gold Rings</a></li>
+          <li><a href="#collections" data-en="Necklaces" data-ta="மாலைகள்">Necklaces</a></li>
+          <li><a href="#collections" data-en="Bangles" data-ta="வளையல்கள்">Bangles</a></li>
+          <li><a href="#collections" data-en="Earrings" data-ta="காதணிகள்">Earrings</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-en="Contact Info" data-ta="தொடர்பு தகவல்">Contact Info</h4>
+        <ul class="footer-contact-list">
+          <li><i class="fa fa-location-dot"></i> 37C, Thalayari St, Pattukkottai 614601</li>
+          <li><i class="fa fa-phone"></i> <a href="tel:+919655297522">+91 96552 97522</a></li>
+          <li><i class="fa fa-envelope"></i> <a href="mailto:rkpthangamaligai@gmail.com">rkpthangamaligai@gmail.com</a></li>
+          <li><i class="fa fa-clock"></i> <span data-en="9:25 AM – 9:00 PM" data-ta="காலை 9:25 – இரவு 9:00">9:25 AM – 9:00 PM</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p data-en="© 2025 RKP Thangamaligai. All Rights Reserved. Made with ❤️ in Pattukkottai." data-ta="© 2025 RKP தங்கமாளிகை. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை. பட்டுக்கோட்டையில் ❤️ உடன் உருவாக்கப்பட்டது.">© 2025 RKP Thangamaligai. All Rights Reserved. Made with ❤️ in Pattukkottai.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════ FLOATING BTNS ═══ -->
+<a href="https://wa.me/919655297522?text=Hi, I want to know about your jewellery collections" target="_blank" class="float-whatsapp" id="floatWA">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span class="float-label" data-en="WhatsApp Us" data-ta="வாட்ஸ்அப்">WhatsApp Us</span>
+</a>
+
+<button class="float-top" id="floatTop" onclick="scrollToTop()" style="display:none">
+  <i class="fa fa-chevron-up"></i>
+</button>
+
+<!-- ═══════════════════════════════════════════ EXIT POPUP ═══ -->
+<div class="popup-overlay" id="exitPopup">
+  <div class="popup-card">
+    <button class="popup-close" onclick="closePopup()"><i class="fa fa-xmark"></i></button>
+    <div class="popup-icon">💎</div>
+    <h3 data-en="Get Today's Gold Rate on WhatsApp!" data-ta="வாட்ஸ்அப்பில் இன்றைய தங்க விலை பெறுங்கள்!">Get Today's Gold Rate on WhatsApp!</h3>
+    <p data-en="Join 2,000+ happy customers. Get daily gold rate updates, special offers & bridal packages." data-ta="2,000+ மகிழ்ச்சியான வாடிக்கையாளர்களுடன் சேருங்கள். தினசரி தங்க விலை புதுப்பிப்புகள், சிறப்பு சலுகைகள் மற்றும் மணமகள் தொகுப்புகள் பெறுங்கள்.">Join 2,000+ happy customers. Get daily gold rate updates, special offers &amp; bridal packages.</p>
+    <a href="https://wa.me/919655297522?text=Please send me today's gold rate" target="_blank" class="btn-whatsapp popup-wa-btn">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span data-en="Get Gold Rate on WhatsApp" data-ta="வாட்ஸ்அப்பில் தங்க விலை பெறுங்கள்">Get Gold Rate on WhatsApp</span>
+    </a>
+    <button class="popup-dismiss" onclick="closePopup()" data-en="No thanks, maybe later" data-ta="வேண்டாம், பின்னர் பார்க்கலாம்">No thanks, maybe later</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
